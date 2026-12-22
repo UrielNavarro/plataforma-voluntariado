@@ -1,0 +1,36 @@
+# IDEs y editor
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+
+# Java / Maven (api-voluntariado)
+api-voluntariado/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Android / Gradle (android-app)
+android-app/build/
+android-app/*/build/
+android-app/.gradle/
+android-app/.cxx/
+android-app/.externalNativeBuild/
+android-app/captures/
+android-app/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+
+# Variables de entorno y logs
+.env
+.env.*
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini

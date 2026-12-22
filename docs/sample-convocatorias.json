@@ -1,0 +1,47 @@
+[
+  {
+    "titulo": "Reforestación Parque Metropolitano",
+    "descripcion": "Plantación de árboles nativos y riego inicial. Llevar ropa cómoda y termo de agua.",
+    "organizacion": "Verde León A.C.",
+    "categoria": "Medio ambiente",
+    "ubicacion": {
+      "ciudad": "León",
+      "estado": "Guanajuato"
+    },
+    "fecha": "2026-12-20T09:00:00Z",
+    "duracion_horas": 4,
+    "voluntarios_requeridos": 20,
+    "voluntarios_registrados": 0,
+    "estado": "abierta"
+  },
+  {
+    "titulo": "Taller básico de programación para jóvenes",
+    "descripcion": "Apoyo como mentor durante sesiones introductorias de Python para secundaria.",
+    "organizacion": "Código Comunitario",
+    "categoria": "Educación",
+    "ubicacion": {
+      "ciudad": "Guadalajara",
+      "estado": "Jalisco"
+    },
+    "fecha": "2026-12-27T10:00:00Z",
+    "duracion_horas": 3,
+    "voluntarios_requeridos": 8,
+    "voluntarios_registrados": 0,
+    "estado": "abierta"
+  },
+  {
+    "titulo": "Acopio y clasificación de alimentos",
+    "descripcion": "Organización de despensas básicas para distribución en colonias prioritarias.",
+    "organizacion": "Banco de Alimentos",
+    "categoria": "Asistencia social",
+    "ubicacion": {
+      "ciudad": "León",
+      "estado": "Guanajuato"
+    },
+    "fecha": "2027-01-10T08:30:00Z",
+    "duracion_horas": 5,
+    "voluntarios_requeridos": 15,
+    "voluntarios_registrados": 0,
+    "estado": "abierta"
+  }
+]
