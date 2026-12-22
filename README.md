@@ -24,12 +24,9 @@ plataforma-voluntariado/
 
 ## Capturas
 
-<!-- Sube tus capturas en docs/screenshots/ y descomenta este bloque -->
-<!--
 | Login | Listado | Detalle e inscripción | Consola web (ADMIN) |
 | :---: | :---: | :---: | :---: |
 | ![Login](docs/screenshots/login.png) | ![Listado](docs/screenshots/listado.png) | ![Detalle](docs/screenshots/detalle.png) | ![Web](docs/screenshots/web-admin.png) |
--->
 
 ## Modelo de datos (MongoDB)
 
